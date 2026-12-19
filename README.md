@@ -170,3 +170,5 @@ Dùng để giảm lag Discord Web trên điện thoại, quản lý vô hạn t
 - **Tuyệt đối không** đẩy file `accounts.json` chứa token thật lên GitHub công khai (đã được chặn sẵn trong `.gitignore`).
 - Đổi ngay `web.password` mặc định trước khi chạy trên máy chủ có mở cổng công khai.
 - Khi lấy token từ trình duyệt, **không bấm Đăng xuất (Log out)** vì Discord sẽ hủy token đó ngay lập tức; hãy dùng nút **Acc mới (An toàn)** của script Tampermonkey.
+
+# Sever Discord: gg/9d5BREQQrB
