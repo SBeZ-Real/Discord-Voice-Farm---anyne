@@ -5,3 +5,6 @@ config.local.json
 !.env.example
 *.log
 node_modules/
+accounts.json
+accounts.bak.json
+games_cache.json
