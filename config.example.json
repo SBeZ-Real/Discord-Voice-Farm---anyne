@@ -1,0 +1,82 @@
+{
+  "web": {
+    "enabled": true,
+    "port": 25885,
+    "password": "doi_mat_khau_cua_ban"
+  },
+  "watch": {
+    "enabled": false,
+    "userId": "",
+    "follow": true
+  },
+  "autoReact": {
+    "enabled": false,
+    "channelIds": [
+      "ID_KENH_CHAT_THA_EMOJI"
+    ],
+    "emojis": [
+      "🔥",
+      "💀",
+      "😂",
+      "👀"
+    ],
+    "maxAccounts": 2,
+    "ignoreBots": true
+  },
+  "mimic": {
+    "enabled": false,
+    "channelId": "ID_KENH_CHAT_NHAI",
+    "chance": 0.6,
+    "minDelayMs": 1200,
+    "maxDelayMs": 3200,
+    "cooldownMs": 3000,
+    "ignoreBots": true
+  },
+  "deadChat": {
+    "enabled": false,
+    "channelId": "ID_KENH_DEAD_CHAT",
+    "intervalMinutes": 30,
+    "message": "Sever Dead chat rồi à",
+    "staggerMs": 350,
+    "ignoreBots": true
+  },
+  "defaults": {
+    "guildId": "ID_SERVER_DISCORD",
+    "channelId": "ID_KENH_VOICE",
+    "selfMute": true,
+    "selfDeaf": true,
+    "selfVideo": false,
+    "stream": true,
+    "status": "online",
+    "farmGameTime": true,
+    "gameSlots": 3,
+    "rotateGameHours": 6
+  },
+  "accounts": [
+    {
+      "name": "Acc1",
+      "token": "DAN_TOKEN_ACC_1_VAO_DAY",
+      "status": "online"
+    },
+    {
+      "name": "Acc2",
+      "token": "DAN_TOKEN_ACC_2_VAO_DAY",
+      "status": "idle"
+    },
+    {
+      "name": "Acc3",
+      "token": "DAN_TOKEN_ACC_3_VAO_DAY",
+      "status": "dnd"
+    },
+    {
+      "name": "Acc4",
+      "token": "DAN_TOKEN_ACC_4_VAO_DAY",
+      "status": "online"
+    },
+    {
+      "name": "Acc5",
+      "token": "DAN_TOKEN_ACC_5_VAO_DAY",
+      "status": "idle"
+    }
+  ]
+}
