@@ -1,0 +1,8 @@
+node_modules/
+accounts.json
+accounts.bak.json
+games_cache.json
+farm_state.json
+.env
+*.log
+*.tmp

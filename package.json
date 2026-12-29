@@ -1,0 +1,20 @@
+{
+  "name": "discord-voice-farm",
+  "version": "2.1.0",
+  "description": "Multi-account Discord Voice/LIVE AFK, Game Time 24/7, Stream Watcher & Web Dashboard",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "spaceify": "node platforms/spaceify.js",
+    "windows": "node platforms/windows.js",
+    "linux": "node platforms/linux.js",
+    "termux": "node platforms/termux.js",
+    "test": "node --test tests/*.test.cjs"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

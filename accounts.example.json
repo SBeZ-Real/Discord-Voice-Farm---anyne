@@ -1,0 +1,47 @@
+{
+  "web": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 25885,
+    "password": "doi_mat_khau_cua_ban"
+  },
+  "watch": {
+    "enabled": false,
+    "userId": "",
+    "follow": true
+  },
+  "deadChat": {
+    "enabled": false,
+    "channelId": "ID_KENH_DEAD_CHAT",
+    "intervalMinutes": 30,
+    "message": "Sever Dead chat rồi à",
+    "staggerMs": 350,
+    "ignoreBots": true
+  },
+  "defaults": {
+    "guildId": "ID_SERVER_DISCORD",
+    "channelId": "ID_KENH_VOICE",
+    "selfMute": true,
+    "selfDeaf": true,
+    "selfVideo": false,
+    "stream": true,
+    "status": "online",
+    "farmGameTime": true,
+    "gameSlots": 3,
+    "rotateGameHours": 6
+  },
+  "accounts": [
+    {
+      "name": "Acc1",
+      "token": "DAN_TOKEN_ACC_1_VAO_DAY",
+      "status": "online",
+      "proxy": ""
+    },
+    {
+      "name": "Acc2",
+      "token": "DAN_TOKEN_ACC_2_VAO_DAY",
+      "status": "idle",
+      "proxy": ""
+    }
+  ]
+}
